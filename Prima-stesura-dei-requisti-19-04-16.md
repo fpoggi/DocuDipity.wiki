@@ -17,12 +17,19 @@ Si potrebbe usare un menu a sinistra che permette di passare dalla sezione di ge
 
 # Elenco preliminare requisiti
 
+* l'utente si registra
 * l'utente crea una nuova regola
+* l'utente salva la sua regola come privata
 * l'utente vede l'applicazione di una regola al documento corrente
-* l'utente modifica una regola, ossia il JS e CSS
+* l'utente modifica una sua regola, ossia il JS e CSS
 * l'utente modifica i metadati della regola, es. titolo, descrizione breve, etc.
 * l'utente cambia una regola da privata a pubblica
 * l'utente cancella una sua regola
+* l'utente ha a disposizione uno storico delle proprie regole private e pubbliche
+* l'utente ha a disposizione le regole pubbliche di tutti
+* l'utente ricerca le regole
+* l'utente visualizza la regola
+* l'utente edita la regola e la salva con un altro nome
 
 DA COMPLETARE.
 
