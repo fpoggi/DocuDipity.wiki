@@ -14,6 +14,8 @@ Layout modulare (bootstrap).
 Il layout prevedere una pagina principale per la visualizzazione/modifica di una regola su un documento e una toolbar (o menu o altri widget da decidere) per la gestione e navigazione delle regole.
 
 Si potrebbe usare un menu a sinistra che permette di passare dalla sezione di gestione delle regole alla finestra principale e viceversa.
+Si potrebbe usare anche un campo per la ricerca delle regole. 
+
 
 # Elenco preliminare requisiti
 
