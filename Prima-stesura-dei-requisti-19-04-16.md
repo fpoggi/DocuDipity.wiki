@@ -20,6 +20,7 @@ Si potrebbe usare anche un campo per la ricerca delle regole.
 # Elenco preliminare requisiti
 
 * l'utente si registra
+* l'utente sceglie il documento su cui sperimentare le regole
 * l'utente crea una nuova regola
 * l'utente salva la sua regola come privata
 * l'utente vede l'applicazione di una regola al documento corrente
