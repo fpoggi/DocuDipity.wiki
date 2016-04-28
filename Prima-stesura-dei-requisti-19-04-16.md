@@ -24,6 +24,7 @@ Si potrebbe usare un menu a sinistra che permette di passare dalla sezione di ge
 * l'utente cambia una regola da privata a pubblica
 * l'utente cancella una sua regola
 
+DA COMPLETARE.
 
 # Entità principali
 
