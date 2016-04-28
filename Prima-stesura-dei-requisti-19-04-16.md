@@ -55,3 +55,5 @@ Potremmo poi pensare di aggiungere categorie o tag (folksonomie).
 * Nella pagina principale ci sarà anche li possibilità di avere tutte le regole (private e pubbliche proprie e pubbliche comuni) in modo tale da essere editate direttamente? Se si allora la parte di gestione (a parte per la cancellazione di regole e registrazione) a cosa serve se tutto il resto sarà fattibile anche la pagina principale ?
 
 * Un possibile menu a tendina a sinistra nella principale, a parte per il login e il passaggio da un'eventuale pagina di gestione a questa e viceversa, a cosa serve?
+
+* L'utente può caricare documenti scientifici ? o può solo visualizzarli ?
